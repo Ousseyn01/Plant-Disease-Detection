@@ -147,4 +147,4 @@ Python · TensorFlow / Keras · NumPy · Pillow · Matplotlib · Streamlit · Fa
 
 ## 👤 Auteur
 
-**Ousseynou Ndiaye** — Étudiant en Master Big Data, Université de Pau et des Pays de l'Adour
+**Ousseynou Ndiaye** — Étudiant en Master 1 Mathématiques appliquées - parcours Big Data, Université de Pau et des Pays de l'Adour
